@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MyTrend — Discover What’s Next</title>
+    <meta name="description" content="MyTrend helps you discover and track emerging trends across tech, culture, and business." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#" class="brand">
+        <img src="assets/logo.svg" alt="MyTrend logo" class="logo" />
+        <span class="brand-name">MyTrend</span>
+      </a>
+      <nav class="nav" data-nav>
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#subscribe" class="cta">Get updates</a>
+      </nav>
+      <button class="hamburger" aria-label="Toggle menu" data-nav-toggle>
+        <span></span><span></span><span></span>
+      </button>
+      <button class="theme-toggle" aria-label="Toggle dark mode" data-theme-toggle>
+        <span class="sun">☀️</span>
+        <span class="moon">🌙</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Discover what’s next</h1>
+          <p>Track emerging trends across tech, culture, and business. Curated signals. Actionable insights.</p>
+          <form class="subscribe" id="subscribe" data-subscribe>
+            <input type="email" name="email" placeholder="Enter your email" required />
+            <button type="submit">Get early access</button>
+            <p class="form-message" aria-live="polite" data-form-message></p>
+          </form>
+        </div>
+        <div class="hero-art">
+          <img src="assets/hero.png" alt="Trend dashboard preview" onerror="this.style.display='none'" />
+          <div class="gradient-orb"></div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <h2>Why MyTrend</h2>
+        <div class="grid">
+          <article>
+            <h3>Signal aggregation</h3>
+            <p>News, social, research, and market data in one place.</p>
+          </article>
+          <article>
+            <h3>Trend scoring</h3>
+            <p>Quantify momentum with transparent, auditable metrics.</p>
+          </article>
+          <article>
+            <h3>Alerts that matter</h3>
+            <p>Cut through the noise with intent-based notifications.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="how">
+        <h2>How it works</h2>
+        <ol class="steps">
+          <li><strong>Collect</strong> signals from trusted sources</li>
+          <li><strong>Score</strong> momentum and relevance</li>
+          <li><strong>Deliver</strong> timely insights to your inbox</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span data-year></span> MyTrend. All rights reserved.</p>
+      <a href="#" class="text-link">Privacy</a>
+      <a href="#" class="text-link">Terms</a>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
